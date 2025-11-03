@@ -13,7 +13,7 @@
  * 输入：nums = [2,0,1]
  * 输出：[0,1,2]
  */
-
+//代码正常
 class Solution {
     public void sortColors(int[] nums) {
         int n = nums.length;
